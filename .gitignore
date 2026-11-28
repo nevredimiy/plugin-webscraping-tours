@@ -1,0 +1,10 @@
+.env
+docker/plugins/*.zip
+event-importer/vendor/
+/.idea/
+build/
+dist/
+
+# Raw page dumps from third-party sites (findings are in research/SOURCES.md)
+research/**/*.html
+research/alicante/wp-json-root.json

@@ -1,0 +1,16 @@
+HTTP/2 200 
+server: nginx
+date: Sat, 28 Nov 2026 16:25:37 GMT
+content-type: application/json; charset=UTF-8
+x-powered-by: PHP/8.3.37
+x-robots-tag: noindex
+x-content-type-options: nosniff
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+x-wp-total: 60
+x-wp-totalpages: 12
+link: <https://alicanteturismo.com/wp-json/wp/v2/mec-events?per_page=5&page=2>; rel="next"
+allow: GET
+vary: Origin,Accept-Encoding
+x-powered-by: PleskLin
+

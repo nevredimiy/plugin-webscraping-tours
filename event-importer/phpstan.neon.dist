@@ -1,0 +1,20 @@
+includes:
+    - vendor/szepeviktor/phpstan-wordpress/extension.neon
+
+parameters:
+    level: 6
+    phpVersion: 80100 # minimum supported PHP
+    paths:
+        - event-importer.php
+        - uninstall.php
+        - src
+    scanFiles:
+        - vendor/php-stubs/wp-cli-stubs/wp-cli-stubs.php
+        - vendor/php-stubs/wp-cli-stubs/wp-cli-commands-stubs.php
+        - vendor/php-stubs/wp-cli-stubs/wp-cli-tools-stubs.php
+        - tools/phpstan-stubs.php
+    bootstrapFiles:
+        - tools/phpstan-bootstrap.php
+    scanDirectories:
+        - vendor/woocommerce/action-scheduler
+    treatPhpDocTypesAsCertain: false

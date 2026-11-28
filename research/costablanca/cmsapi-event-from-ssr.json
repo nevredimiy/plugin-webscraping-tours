@@ -1,0 +1,1743 @@
+{
+  "result": [
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Pedreguer",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "b2f86640-8438-4557-85c7-aa02a315f0d1",
+          "type": "taxonomy_term--event_type",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.80869,
+            0.058043
+          ]
+        }
+      },
+      "startDate": "2026-02-05T09:00:00Z",
+      "endDate": "2026-12-31T20:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:a9856dd8_a21e_4748_8d84_a731eae76115",
+      "name": "L'Albarda Garden",
+      "description": "<p class=\"text-align-justify\">The <strong>L'Albarda Garden</strong> is a benchmark in the world of Mediterranean gardening. Created in 1990, this garden showcases the rich variety of flora associated with this climate. L'Albarda covers an area of around 50,000 m2 and has more than 700 species of native plants, as well as an extensive collection of roses and palm trees.</p>\n<p class=\"text-align-justify\">In addition to its <strong>great botanical biodiversity</strong>, L'Albarda has a formal garden and a wild garden, recreating the image of the ancient Valencian Renaissance gardens, influenced by Arab culture.</p>\n<p class=\"text-align-justify\">As a <strong>Renaissance garden</strong>, the architectural aspects are of great importance.</p>\n<p class=\"text-align-justify\">Visitors will see beautiful walkways, pergolas, gazebos and fountains that will transport their imagination to times gone by.</p>\n<ul style=\"text-align:justify;\">\n<li><a href=\"https://www.jardinalbarda.com/reserva-experiencia/\" target=\"_system\"><span class=\"ms-rteThemeForeColor-5-0\" style=\"\"><strong>Opening hours and prices</strong></span></a></li>\n</ul>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        },
+        {
+          "id": "961bf6c2-9f1e-45e6-8f58-c4c30691a07c",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "947251f5-587d-4f73-ac4c-ac3ed5980bb5",
+          "type": "taxonomy_term--typology",
+          "text": "Parks and recreation",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "summary": "El jardín de L'Albarda es un modelo de referencia en el mundo de la jardinería mediterránea.",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2025-10/pedreguer_lalbarda_evento_2025.jpg",
+          "fid": "e7a4ce65-d911-4fc1-ae09-2ebd085c68be",
+          "type": "image/jpeg",
+          "title": "pedreguer_lalbarda_evento_2025.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2025-10/pedreguer_lalbarda_evento_2025.jpg",
+            "text": "pedreguer_lalbarda_evento_2025.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2025-10/pedreguer_lalbarda_evento_2025.jpg",
+          "altText": "jardin_pedreguer",
+          "height": 538,
+          "width": 768
+        }
+      ],
+      "slug": "l-albarda-garden",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "11c75714-8196-4ffe-87a4-a2b062be2607",
+          "moderationState": "published",
+          "name": "Pedreguer",
+          "status": 1,
+          "title": "Pedreguer",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Ibi",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "8e392aef-0dc1-46a0-bf81-da5dfa507c37",
+          "type": "taxonomy_term--event_type",
+          "text": "Sports",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.624782,
+            -0.573894
+          ]
+        }
+      },
+      "startDate": "2026-03-14T08:00:00Z",
+      "endDate": "2026-12-24T14:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:c9545a3d_d6ce_4bca_9df3_b5940613614e",
+      "name": "Magical Routes through the Mountains of Ibi:",
+      "description": "<p class=\"text-align-justify\"><strong>Magical Routes through the Mountains of Ibi:</strong></p>\n<p>Seven hiking routes spread throughout the year:</p>\n<ul>\n<li class=\"text-align-justify\">14 March: ‘Serra Grossa – Alt de la Sra. Marleta or Fernoveta’ (994 m). Departure from the Biodiversity Museum.</li>\n<li class=\"text-align-justify\">25 April: ‘Serra del Biscol – Racó de les Rates’ (1,071 m). Departure by car from Ibi Town Hall.</li>\n<li class=\"text-align-justify\">30 May: Carrascal de la Font Roja Natural Park – Alt de Pilatos (1,341 m). Departure by car from Ibi Town Hall.</li>\n<li class=\"text-align-justify\">26 September: ‘Serra del Carrascal – Pedra dels Tres Termes’ (1,154 m). Departure by car from Ibi Town Hall.</li>\n<li class=\"text-align-justify\">24 October: ‘Serra del Carrascal – Cabeçet de Domingo’ (1,105 m). Departure by car from Ibi Town Hall.</li>\n<li class=\"text-align-justify\">28 November: ‘Serra del Quarter – Cabeç Roig’ (914 m). Departure by car from Ibi Town Hall.</li>\n<li class=\"text-align-justify\">24 December: Ascent to Belén de la Teixereta (1,338 m). Departure from Plaza de la Palla.</li>\n<li class=\"text-align-justify\">All routes are scheduled to depart at 9 a.m.</li>\n</ul>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "b52547b2-acc6-460b-a5b2-905b7c4a938b",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Sports",
+          "icon": ""
+        },
+        {
+          "id": "961bf6c2-9f1e-45e6-8f58-c4c30691a07c",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "c1e2db0b-c56d-4bb7-8921-7f90cfee91fb",
+          "type": "taxonomy_term--typology",
+          "text": "Sports event: matches, races, etc.",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "summary": "¡Vuelven las Rutas Mágicas que tanto nos gustan!",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-02/ibi_rutas_deportes_2026.jpg",
+          "fid": "f6a33290-d504-4805-b973-ebd09c48cff3",
+          "type": "image/jpeg",
+          "title": "ibi_rutas_deportes_2026.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-02/ibi_rutas_deportes_2026.jpg",
+            "text": "ibi_rutas_deportes_2026.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-02/ibi_rutas_deportes_2026.jpg",
+          "altText": "rutas_ibi",
+          "height": 2048,
+          "width": 1448
+        }
+      ],
+      "slug": "magical-routes-through-the-mountains-of-ibi",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "8262ee49-118d-47ce-b212-5fcabdf832e5",
+          "moderationState": "published",
+          "name": "Ibi",
+          "status": 1,
+          "title": "Ibi",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Vall de Gallinera (La)",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "b2f86640-8438-4557-85c7-aa02a315f0d1",
+          "type": "taxonomy_term--event_type",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.818602,
+            -0.226954
+          ]
+        }
+      },
+      "startDate": "2026-03-15T09:00:00Z",
+      "endDate": "2026-12-13T20:45:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:fe3df775_8f80_40ce_9be3_f88619e2477b",
+      "name": "Guided Tours and Excursions",
+      "description": "<p class=\"text-align-justify\">Discover 14 hiking trails and a host of surprises waiting to be discovered. Springs, stunning mountains, lagoons, cave paintings, charming villages...</p>\n<p class=\"text-align-justify\">La Vall de Gallinera is one of several general terms of medieval origin that has remained virtually unchanged from the Andalusian period to the present day.</p>\n<p class=\"text-align-justify\"> </p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        },
+        {
+          "id": "961bf6c2-9f1e-45e6-8f58-c4c30691a07c",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "295261c2-992a-491b-b7f5-358466a6b6c2",
+          "type": "taxonomy_term--typology",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-02/vall_gallinera_rutes_eventos_2026.jpeg",
+          "fid": "94e531cb-f2a0-4094-aee4-f506b84dd2c7",
+          "type": "image/jpeg",
+          "title": "vall_gallinera_rutes_eventos_2026.jpeg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-02/vall_gallinera_rutes_eventos_2026.jpeg",
+            "text": "vall_gallinera_rutes_eventos_2026.jpeg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-02/vall_gallinera_rutes_eventos_2026.jpeg",
+          "altText": "rutes_vall gallinera",
+          "height": 1800,
+          "width": 1440
+        }
+      ],
+      "slug": "guided-tours-and-excursions",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "96846f33-a5b0-4bb1-9bf1-8ae05f47ccea",
+          "moderationState": "published",
+          "name": "Vall de Gallinera (La)",
+          "status": 1,
+          "title": "Vall de Gallinera (La)",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Alicante/Alacant",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "b2f86640-8438-4557-85c7-aa02a315f0d1",
+          "type": "taxonomy_term--event_type",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.345716,
+            -0.492383
+          ]
+        }
+      },
+      "startDate": "2026-10-15T06:00:00Z",
+      "endDate": "2026-12-31T22:55:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:a9263547_5627_4f74_ac23_b2bcb8e91743",
+      "name": "Agenda Cultural Diputación Alicante",
+      "description": "<p class=\"text-align-justify\">La Diputación de Alicante te acerca la cultura a través de la Agenda Cultural Online.</p>\n<p class=\"text-align-justify\">Todas las propuestas a tu alcance: música, exposiciones, actividades en familia, talleres e iniciativas didácticas, ciclos temáticos, charlas informativas, visitas guiadas y mucho más.</p>\n<p class=\"text-align-justify\"> </p>\n<ul>\n<li class=\"text-align-justify\"><a href=\"https://agendacultural.diputacionalicante.es/\" target=\"_system\">+ info de todos los eventos</a></li>\n</ul>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "961bf6c2-9f1e-45e6-8f58-c4c30691a07c",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "782731c8-e160-4f8e-a13e-8d6ee8b24b10",
+          "type": "taxonomy_term--typology",
+          "text": "General event, including performing or literary arts",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "summary": "CITAS EN LA PROVINCIA CON LA DIPUTACIÓN DE ALICANTE",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-06/diputacion_alicante_0.jpg",
+          "fid": "66a1d2f1-91eb-4c3a-bfe7-e7f3c12457f3",
+          "type": "image/jpeg",
+          "title": "diputacion_alicante.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-06/diputacion_alicante_0.jpg",
+            "text": "diputacion_alicante.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-06/diputacion_alicante_0.jpg",
+          "altText": "alicante_diputación",
+          "height": 456,
+          "width": 326
+        }
+      ],
+      "slug": "agenda-cultural-diputacion-alicante",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "f5c0ff72-30ab-46c1-8646-2abaf23223ac",
+          "moderationState": "published",
+          "name": "Alicante / Alacant",
+          "status": 1,
+          "title": "Alicante / Alacant",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Aspe",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "8e392aef-0dc1-46a0-bf81-da5dfa507c37",
+          "type": "taxonomy_term--event_type",
+          "text": "Sports",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.331496,
+            -0.79917
+          ]
+        }
+      },
+      "startDate": "2026-10-24T06:00:00Z",
+      "endDate": "2026-12-12T22:30:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:12d6d76f_d4bd_4ccd_960a_867756bc3287",
+      "name": "Autumn in Aspe: Explore it, enjoy it",
+      "description": "<p data-pm-slice=\"1 1 []\"><strong>Autumn in Aspe (Aspe)</strong></p>\n<p class=\"text-align-justify\">This autumn, let yourself be captivated by Aspe’s natural beauty. We invite you to explore unique trails, breathe fresh air and discover magical places through three unforgettable experiences:</p>\n<p class=\"text-align-justify\">1️⃣ <strong>Tarafa Trail Interpretive Walk:</strong> on 24 October, connect with local history and the landscape. (8 km, easy).</p>\n<p class=\"text-align-justify\">2️⃣ <strong>Upanel Trail Night Walk:</strong> on 20 November, experience the magic of walking beneath the moon and stars. (10 km, easy).</p>\n<p class=\"text-align-justify\">3️⃣ <strong>La Coca Trail Interpretive Walk:</strong> on 12 December, see out the year surrounded by nature. (8 km, easy).</p>\n<p class=\"text-align-justify\">All walks are guided, easy in difficulty and last approximately 3–5 hours. A perfect opportunity to enjoy time with family or friends!</p>\n<p class=\"text-align-justify\">🎟️ Registration is required and places are limited. Scan the QR code in the image or register via <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSf7evvcEEg6CZ9hkgh2oFhUK3Im58SXuUAt1JjBYYgBJsb6jw/viewform\" target=\"_system\">this link</a> to secure your place.</p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "b52547b2-acc6-460b-a5b2-905b7c4a938b",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Sports",
+          "icon": ""
+        },
+        {
+          "id": "961bf6c2-9f1e-45e6-8f58-c4c30691a07c",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "c1e2db0b-c56d-4bb7-8921-7f90cfee91fb",
+          "type": "taxonomy_term--typology",
+          "text": "Sports event: matches, races, etc.",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/aspe_rutas_evento_2026.png",
+          "fid": "0ffa8bd4-eec0-4505-b812-b4e6a72b9a5b",
+          "type": "image/png",
+          "title": "aspe_rutas_evento_2026.png",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/aspe_rutas_evento_2026.png",
+            "text": "aspe_rutas_evento_2026.png"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-10/aspe_rutas_evento_2026.png",
+          "altText": "aspe_rutas",
+          "height": 745,
+          "width": 593
+        }
+      ],
+      "slug": "autumn-in-aspe-explore-it-enjoy-it",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "72797006-ee74-45c7-91f3-aaf396ff7fe7",
+          "moderationState": "published",
+          "name": "Aspe",
+          "status": 1,
+          "title": "Aspe",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Pinoso/Pinós (El)",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "5b0b7bf4-a44e-4b2f-a81d-c6547c3f28c8",
+          "type": "taxonomy_term--event_type",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.403555,
+            -1.04127
+          ]
+        }
+      },
+      "startDate": "2026-10-24T15:00:00Z",
+      "endDate": "2026-12-20T22:55:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:6883619f_4059_4882_b6c4_fd603104f68b",
+      "name": "Packs Pinoso Experience",
+      "description": "<p data-pm-slice=\"1 1 []\"><strong>Do you really know Pinoso?</strong></p>\n<p>Starting this weekend, you can discover its heritage, gastronomy and wines with two experiences taking place on the last weekend of every month until the end of the year.</p>\n<p><strong>SATURDAY – CULTURAL PACKAGE | FREE</strong></p>\n<p>A guided tour of places such as:</p>\n<p>🔹 Clock Tower<br/>\r\n🔹 Fuente del Homenaje<br/>\r\n🔹 Market<br/>\r\n🔹 Marble and Wine House</p>\n<p><strong>SUNDAY – WINE TOURISM PACKAGE | €20 per person</strong></p>\n<p>Includes:</p>\n<p>🔹 Marble and Wine House<br/>\r\n🔹 Guided tour of Bodegas Volver<br/>\r\n🔹 Wine tasting</p>\n<p>🍴 In addition, several local restaurants offer special menus to complete the experience.</p>\n<p>⚠️ Places are limited and advance booking is required.</p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "295261c2-992a-491b-b7f5-358466a6b6c2",
+          "type": "taxonomy_term--typology",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/pinoso_pack_evento_2026.jpg",
+          "fid": "4a1e6973-d029-4c28-b8f9-6c15ea20a7ef",
+          "type": "image/jpeg",
+          "title": "pinoso_pack_evento_2026.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/pinoso_pack_evento_2026.jpg",
+            "text": "pinoso_pack_evento_2026.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-10/pinoso_pack_evento_2026.jpg",
+          "altText": "experience_pinoso",
+          "height": 531,
+          "width": 376
+        }
+      ],
+      "slug": "packs-pinoso-experience",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "6af286cf-d107-4517-be55-cf0336adca51",
+          "moderationState": "published",
+          "name": "Pinoso / Pinós (El)",
+          "status": 1,
+          "title": "Pinoso / Pinós (El)",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Orihuela",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "f897676e-16dc-44db-a7db-9dac610d369f",
+          "type": "taxonomy_term--event_type",
+          "text": "Culture",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.084921,
+            -0.949134
+          ]
+        }
+      },
+      "startDate": "2026-11-01T07:00:00Z",
+      "endDate": "2026-11-30T22:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:3ee44f18_6632_45c1_91d4_7f201df53256",
+      "name": "“Orihuela. Routes and Visits\"",
+      "description": "<p class=\"text-align-justify\" data-pm-slice=\"1 1 []\"><strong>November</strong> brings new opportunities to discover <strong>Orihuela, its heritage, traditions and hidden corners</strong>.</p>\n<p class=\"text-align-justify\">Orihuela presents its <strong>November tourism programme</strong>, featuring <strong>historical tours, convent cuisine and nature activities</strong>.</p>\n<p class=\"text-align-justify\">The programme includes <strong>guided tours</strong>, an <strong>astronomy workshop at MUDIC</strong> and the <strong>installation of nesting boxes at La Pedrera reservoir</strong>.</p>\n<p>🎟️ Limited places available<br/>\r\n🌐 Bookings: <a href=\"https://www.orihuelaturistica.es\" target=\"_system\">www.orihuelaturistica.es</a><br/>\r\n📲 More information: +34 673 836 385</p>\n<p> </p>\n<p> </p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "1d720820-8c9a-48c2-a6f7-b6836dcc71a4",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Cultural",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "9b45abe0-fb73-4b63-80ae-1798e9462a1f",
+          "type": "taxonomy_term--typology",
+          "text": "Cultural event",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/orihuela_noviembre_rutas_2026.jpg",
+          "fid": "2b1d6622-966d-4a3c-a3e6-61591a8985b5",
+          "type": "image/jpeg",
+          "title": "orihuela_noviembre_rutas_2026.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/orihuela_noviembre_rutas_2026.jpg",
+            "text": "orihuela_noviembre_rutas_2026.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-10/orihuela_noviembre_rutas_2026.jpg",
+          "altText": "rutas noviembre_orihuela",
+          "height": 212,
+          "width": 442
+        }
+      ],
+      "slug": "orihuela-routes-and-visits",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "1e5aa8c5-6f46-45d9-8b82-22cba57116e0",
+          "moderationState": "published",
+          "name": "Orihuela",
+          "status": 1,
+          "title": "Orihuela",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Calp",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "b2f86640-8438-4557-85c7-aa02a315f0d1",
+          "type": "taxonomy_term--event_type",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.642007,
+            0.051954
+          ]
+        }
+      },
+      "startDate": "2026-11-01T08:00:00Z",
+      "endDate": "2026-11-30T13:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:0faa56b1_1063_4611_8459_12d353de77ee",
+      "name": "Guided Tours of the Historic Centre",
+      "description": "<p data-pm-slice=\"1 1 []\"><strong>Guided Tours of the Historic Centre (Calp)</strong></p>\n<ul data-pm-slice=\"3 1 []\" data-spread=\"false\">\n<li>\n<p><strong>Dates:</strong> 1–30 November 2026.</p>\n</li>\n<li>\n<p><strong>Time:</strong> 10:30 am.</p>\n</li>\n<li>\n<p><strong>Price:</strong> free.</p>\n</li>\n</ul>\n<p><strong>Registration and bookings:</strong></p>\n<ul data-spread=\"false\">\n<li>\n<p>In person at the tourist information offices.</p>\n</li>\n<li>\n<p>By phone: <strong>+34 965 83 69 20 / +34 965 83 85 32</strong>.</p>\n</li>\n<li>\n<p>By email: <a href=\"mailto:turismo@ajcalp.es\" target=\"_system\"><strong>turismo@ajcalp.es</strong></a>.</p>\n</li>\n</ul>\n<p>Please provide your <strong>full name, telephone number and the number of places you wish to book</strong>.</p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "3601616a-2fd1-4b0f-82cc-76fcc815607b",
+          "type": "taxonomy_term--typology",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/calp_visitas_evento_2026_0.jpg",
+          "fid": "088e5579-231f-4786-9f78-9080ce676cad",
+          "type": "image/jpeg",
+          "title": "calp_visitas_evento_2026.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/calp_visitas_evento_2026_0.jpg",
+            "text": "calp_visitas_evento_2026.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-10/calp_visitas_evento_2026_0.jpg",
+          "altText": "visitas_calp",
+          "height": 2000,
+          "width": 1414
+        }
+      ],
+      "slug": "guided-tours-of-the-historic-centre",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "183a383b-ee75-4286-ab70-df6018cf166d",
+          "moderationState": "published",
+          "name": "Calp",
+          "status": 1,
+          "title": "Calp",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Polop",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "b2f86640-8438-4557-85c7-aa02a315f0d1",
+          "type": "taxonomy_term--event_type",
+          "text": "Leisure",
+          "icon": ""
+        },
+        {
+          "id": "8e392aef-0dc1-46a0-bf81-da5dfa507c37",
+          "type": "taxonomy_term--event_type",
+          "text": "Sports",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.62203,
+            -0.128225
+          ]
+        }
+      },
+      "startDate": "2026-11-01T09:00:00Z",
+      "endDate": "2026-11-29T22:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:150159ba_7ef2_4134_b350_028a96cfb382",
+      "name": "II Polop’s Mountain Month",
+      "description": "<p class=\"text-align-justify\" data-pm-slice=\"1 1 []\"><strong>Polop’s Mountain Month returns for its second edition!</strong> A month packed with nature, adventure and sport to enjoy with family and friends.</p>\n<p class=\"text-align-justify\">The Tourism Department, led by Ángela Fuster, invites you to take part in all the planned experiences. <strong>Every activity in this second edition is completely free!</strong></p>\n<ul>\n<li class=\"text-align-justify\">👉 <strong><a href=\"https://www.facebook.com/AjuntamentDePolopDeLaMarina/posts/1446462984342111/\" target=\"_system\">More information here</a></strong></li>\n</ul>\n<p class=\"text-align-justify\"> </p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "b52547b2-acc6-460b-a5b2-905b7c4a938b",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Sports",
+          "icon": ""
+        },
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "3601616a-2fd1-4b0f-82cc-76fcc815607b",
+          "type": "taxonomy_term--typology",
+          "text": "Leisure",
+          "icon": ""
+        },
+        {
+          "id": "c1e2db0b-c56d-4bb7-8921-7f90cfee91fb",
+          "type": "taxonomy_term--typology",
+          "text": "Sports event: matches, races, etc.",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/polop_montana_evento_2026.jpg",
+          "fid": "fd66d8f3-d9d8-4094-aa0f-88c79be330ad",
+          "type": "image/jpeg",
+          "title": "polop_montana_evento_2026.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/polop_montana_evento_2026.jpg",
+            "text": "polop_montana_evento_2026.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-10/polop_montana_evento_2026.jpg",
+          "altText": "montaña_polop",
+          "height": 619,
+          "width": 494
+        }
+      ],
+      "slug": "ii-polop-s-mountain-month",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "9190b306-b5b0-4d45-92c4-8878c7a9ad78",
+          "moderationState": "published",
+          "name": "Polop",
+          "status": 1,
+          "title": "Polop",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Vall d'Ebo (La)",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "b2f86640-8438-4557-85c7-aa02a315f0d1",
+          "type": "taxonomy_term--event_type",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.811176,
+            -0.177438
+          ]
+        }
+      },
+      "startDate": "2026-11-01T10:00:00Z",
+      "endDate": "2027-01-14T17:30:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:90ce9d2a_82df_4d1d_bd1b_b75d1c7ecc84",
+      "name": "Guided Tour of the Cave of the Rull",
+      "description": "<p><strong>Come and visit this spectacular cave!!!</strong></p>\n<p class=\"text-align-justify\">April has begun, and the Cueva del Rull in the Vall d'Ebo is back to its spring-summer opening hours: it is open every day from 11.00 am to 17.00 pm, without a break.</p>\n<p class=\"text-align-justify\">The price is €7 for adults and €5 for children.</p>\n<p class=\"text-align-justify\">No advance booking is required.</p>\n<p class=\"text-align-justify\">If you are a large group (20 or more people), please call 966400525 to let the staff know.</p>\n<p class=\"text-align-justify\">Payment is by cash only, and the guided tour lasts around 25–30 minutes.</p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        },
+        {
+          "id": "961bf6c2-9f1e-45e6-8f58-c4c30691a07c",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "5712a886-244e-47da-a958-9326047bf3bb",
+          "type": "taxonomy_term--typology",
+          "text": "Tourist resources and Leisure",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "summary": "Ven y visita esta espectacular cueva!!!",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-04/vall_debo_cova_rull_agenda_2026_0.jpg",
+          "fid": "86b9525f-c0e3-4229-9bb7-f6d5aa07850d",
+          "type": "image/jpeg",
+          "title": "vall_debo_cova_rull_agenda_2026.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-04/vall_debo_cova_rull_agenda_2026_0.jpg",
+            "text": "vall_debo_cova_rull_agenda_2026.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-04/vall_debo_cova_rull_agenda_2026_0.jpg",
+          "altText": "cova rull_vall ebo",
+          "height": 267,
+          "width": 189
+        }
+      ],
+      "slug": "guided-tour-of-the-cave-of-the-rull",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "f6250eb4-388f-48d2-b916-dde88dc45766",
+          "moderationState": "published",
+          "name": "Vall d'Ebo (La)",
+          "status": 1,
+          "title": "Vall d'Ebo (La)",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Santa Pola",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "b2f86640-8438-4557-85c7-aa02a315f0d1",
+          "type": "taxonomy_term--event_type",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.192047,
+            -0.554698
+          ]
+        }
+      },
+      "startDate": "2026-11-06T07:30:00Z",
+      "endDate": "2026-11-29T22:30:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:280d598e_dbaa_4cda_99ab_2fdb8d25878c",
+      "name": "Guided tours Santa Pola",
+      "description": "<p class=\"text-align-justify\">Get to know the different <strong>venues of the Museum of the Sea</strong> with <strong>the free accompanied visits scheduled for 2026.</strong></p>\n<p class=\"text-align-justify\">Currently, the <strong>Castle-Fortress</strong> Cultural Center houses the following facilities: the <strong>Museum of the Sea, the Municipal Exhibition Hall, the Assembly Hall \"Baluarte del Duque de Arcos\" and the Chapel of the Virgin of Loreto. </strong></p>\n<p class=\"text-align-justify\">All accompanied visits require prior reservation by calling (+34) 965 41 62 23 during the opening hours of the Museum of the Sea. Tuesday to Saturday from 10:00 to 13:00 and from 16:00 to 19:00. Sundays from 11:00 a.m. to 1:30 p.m.</p>\n<ul>\n<li><a href=\"https://bit.ly/4sypUgh\" target=\"_system\"><strong>Visits require prior reservation</strong></a></li>\n</ul>\n<p> </p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "1d720820-8c9a-48c2-a6f7-b6836dcc71a4",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Cultural",
+          "icon": ""
+        },
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "9b45abe0-fb73-4b63-80ae-1798e9462a1f",
+          "type": "taxonomy_term--typology",
+          "text": "Cultural event",
+          "icon": ""
+        },
+        {
+          "id": "3601616a-2fd1-4b0f-82cc-76fcc815607b",
+          "type": "taxonomy_term--typology",
+          "text": "Leisure",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/santa_pola_visitas_noviembre_evento_2026.png",
+          "fid": "7d9a1c03-3390-4f1d-8912-14695061f7f1",
+          "type": "image/png",
+          "title": "santa_pola_visitas_noviembre_evento_2026.png",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-10/santa_pola_visitas_noviembre_evento_2026.png",
+            "text": "santa_pola_visitas_noviembre_evento_2026.png"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-10/santa_pola_visitas_noviembre_evento_2026.png",
+          "altText": "visitas noviembre_santa pola",
+          "height": 1350,
+          "width": 1080
+        }
+      ],
+      "slug": "guided-tours-santa-pola",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "b438d216-d6f3-48be-a73c-90dbe2190c21",
+          "moderationState": "published",
+          "name": "Santa Pola",
+          "status": 1,
+          "title": "Santa Pola",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Elda",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "8e392aef-0dc1-46a0-bf81-da5dfa507c37",
+          "type": "taxonomy_term--event_type",
+          "text": "Sports",
+          "icon": ""
+        },
+        {
+          "id": "d799e6b4-14e3-4c91-bbb5-ebc653cc74f6",
+          "type": "taxonomy_term--event_type",
+          "text": "Inland",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.478575,
+            -0.79
+          ]
+        }
+      },
+      "startDate": "2026-11-07T07:00:00Z",
+      "endDate": "2026-11-30T22:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:b580a5eb_9e22_4d05_87f4_ba8f19fc8d72",
+      "name": "Nature walks in November",
+      "description": "<p class=\"text-align-justify\"><strong>Elda’s municipal environmental education programme</strong> invites participants to discover Elda’s historic reservoir, the Vinalopó riverside trail and the areas surrounding the Camara, Bolón and Bateig hills. These morning, afternoon and dusk walks combine time in nature with learning about the landscape and enjoying the outdoors responsibly. The Camara hill activity also raises awareness of <strong>forest fire prevention</strong>.</p>\n<p class=\"text-align-justify\"><strong>Check the starting point</strong></p>\n<p class=\"text-align-justify\">The starting point varies depending on the route. Meet at La Casa Colorá for El Pantano, Skate Park Vinalopó for the riverside trail and Bolón hill, the El Marín car park for Camara hill, and the roundabout at the beginning of Avenida de Ronda for Bateig hill. The map marks Skate Park Vinalopó, the starting point for the five riverside walks and the two Bolón walks. <strong>Confirm the exact meeting point for your chosen route when registering.</strong></p>\n<p class=\"text-align-justify\"><strong>Registration and preparation</strong></p>\n<p class=\"text-align-justify\">The Town Council provides <strong><a href=\"mailto:plantonatura@gmail.com\" target=\"_system\">plantonatura@gmail.com</a></strong> for information and registration. Check availability, any fees, difficulty, required equipment and accessibility. These conditions and any prices have not been announced, so the activities should not be assumed to be free.</p>\n<p class=\"text-align-justify\">The published information is available in the <a href=\"https://www.elda.es/elda-programa-nuevas-rutas-y-actividades-de-educacion-ambiental-durante-el-mes-de-noviembre/\" target=\"_system\">municipal announcement of the November programme</a>.</p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "b52547b2-acc6-460b-a5b2-905b7c4a938b",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Sports",
+          "icon": ""
+        },
+        {
+          "id": "20a32c2c-b6a9-4d50-b3d7-3226f9a41004",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Getaways",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "c1e2db0b-c56d-4bb7-8921-7f90cfee91fb",
+          "type": "taxonomy_term--typology",
+          "text": "Sports event: matches, races, etc.",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "summary": "Firelda se inspira en la naturaleza de nuestro valle para celebrar los días 22 y 23 de octubre el comercio, la música, la animación y la gastronomía más autóctona.",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-11/elda_rutas_evento_2026.jpg",
+          "fid": "b5ab42c1-fc22-4928-a94a-3e8494f7312a",
+          "type": "image/jpeg",
+          "title": "elda_rutas_evento_2026.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-11/elda_rutas_evento_2026.jpg",
+            "text": "elda_rutas_evento_2026.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-11/elda_rutas_evento_2026.jpg",
+          "altText": "rutas_elda",
+          "height": 1024,
+          "width": 768
+        }
+      ],
+      "slug": "nature-walks-in-november",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "dce0671c-640b-4ef1-8138-80127325d56a",
+          "moderationState": "published",
+          "name": "Elda",
+          "status": 1,
+          "title": "Elda",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Torrevieja",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "09a419a8-bb7f-49b0-bb57-b8e4d2e9170a",
+          "type": "taxonomy_term--event_type",
+          "text": "Festivals",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            37.977956,
+            -0.682862
+          ]
+        }
+      },
+      "startDate": "2026-11-13T23:00:00Z",
+      "endDate": "2026-12-08T23:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:ebd0a871_c9c8_4165_9e54_29d612b34bee",
+      "name": "Torrevieja Patron Saint Festivities",
+      "description": "<p data-pm-slice=\"1 1 []\"><strong>in honour of the Immaculate Conception (Torrevieja)</strong></p>\n<p class=\"text-align-justify\">Tradition, music and joy come together at Torrevieja’s patron saint festivities, held in honour of the Immaculate Conception, affectionately known as <strong>La Purísima</strong>.</p>\n<p class=\"text-align-justify\">From late November to early December, the streets become a meeting place for residents and visitors alike. Concerts, food competitions —including the popular paella competition—, cultural events, children’s activities and fireworks offer plenty to enjoy with family and friends.</p>\n<p class=\"text-align-justify\">One of the most cherished traditions is <strong>La Charamita</strong>, featuring Lily and her troupe of giants and big-headed figures, who parade through the streets to the sound of the dulzaina, a traditional wind instrument, and the tabor drum. These lively parades fill the town with fun and bring back childhood memories for older generations.</p>\n<p class=\"text-align-justify\">The <strong>floral offering to La Purísima</strong> is another particularly moving occasion: local associations, community groups and residents come together for a tribute that fills the festivities with flowers and heartfelt emotion.</p>\n<p class=\"text-align-justify\">On <strong>8 December</strong>, the patron saint’s feast day, the celebrations reach their high point with a solemn Mass and the procession of the Immaculate Conception through the streets of Torrevieja, accompanied by bands and many worshippers.</p>\n<p class=\"text-align-justify\">An opportunity to discover Torrevieja’s traditions and share in festivities that bring generations together in honour of their patron saint.</p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "88efe0fa-048e-440a-87bd-4abbf502add1",
+          "type": "taxonomy_term--activitytypeenum",
+          "text": "Festivals",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "12873c1a-eb41-4afa-9fd7-188bc5ab5877",
+          "type": "taxonomy_term--typology",
+          "text": "Party",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "summary": "in honour of the Immaculate Conception  (Torrevieja)",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-11/captura_de_pantalla_2026-11-03_120302.png",
+          "fid": "58f86850-3248-46f3-8651-12b67b4e083b",
+          "type": "image/png",
+          "title": "captura_de_pantalla_2026-11-03_120302.png",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-11/captura_de_pantalla_2026-11-03_120302.png",
+            "text": "captura_de_pantalla_2026-11-03_120302.png"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-11/captura_de_pantalla_2026-11-03_120302.png",
+          "altText": "patronales_torrevieja",
+          "height": 787,
+          "width": 546
+        }
+      ],
+      "slug": "torrevieja-patron-saint-festivities",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "9492588a-8dc8-430a-af65-c53e540ff59a",
+          "moderationState": "published",
+          "name": "Torrevieja",
+          "status": 1,
+          "title": "Torrevieja",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Alicante/Alacant",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "83315910-48ad-4262-81b7-ce401db140e6",
+          "type": "taxonomy_term--event_type",
+          "text": "Gastronomy",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.08633,
+            -0.945202
+          ]
+        }
+      },
+      "startDate": "2026-11-16T12:00:00Z",
+      "endDate": "2026-12-16T22:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:063f7e3b_5aac_4429_b05c_0234c72db4be",
+      "name": "Tavern Keepers’ Trail",
+      "description": "<p class=\"text-align-justify\">From <strong>16 November to 16 December 2026</strong>, discover the <strong>Alicante Tavern Keepers’ Trail</strong>.</p>\n<p class=\"text-align-justify\">This tapas trail brings to life the history of the taverns that sold the famous <em>Vino de Alicante</em> in the city centre during the 16th and 17th centuries.</p>\n<p class=\"text-align-justify\">The names of the tapas pay tribute to those tavern keepers and to the architectural and cultural heritage left by a winemaking tradition documented over three centuries by the <em>Junta d’Inhibició del Vi Foraster</em>.</p>\n<p class=\"text-align-justify\">Take a stroll through the city, try tapas paired with today’s <strong>Alicante PDO wines</strong> and become part of this story for <strong>just €5</strong>.</p>\n<p class=\"text-align-justify\"><a href=\"https://alicanteturismo.com/wp-content/uploads/2026/11/restaurantes-participantes-ruta-taberneros.pdf\" target=\"_system\">Download the guide to participating restaurants on the 2026 Alicante Tavern Keepers’ Trail (PDF)</a></p>\n<p class=\"text-align-justify\" data-end=\"1260\" data-start=\"1088\"> </p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "ffb1660f-1461-4678-b831-7c99735d5f9b",
+          "type": "taxonomy_term--producttype",
+          "text": "Gastronomy",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "cd9b298a-c52f-48e0-b378-2ecc57b1f599",
+          "type": "taxonomy_term--typology",
+          "text": "Catering",
+          "icon": ""
+        },
+        {
+          "id": "295261c2-992a-491b-b7f5-358466a6b6c2",
+          "type": "taxonomy_term--typology",
+          "text": "Events",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2025-10/alicate_taberneros_evento_alicante.jpg",
+          "fid": "3b6c13fa-852a-43b0-90bc-e35041800499",
+          "type": "image/jpeg",
+          "title": "alicate_taberneros_evento_alicante.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2025-10/alicate_taberneros_evento_alicante.jpg",
+            "text": "alicate_taberneros_evento_alicante.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2025-10/alicate_taberneros_evento_alicante.jpg",
+          "altText": "ruta taberneros_alicante",
+          "height": 400,
+          "width": 282
+        }
+      ],
+      "slug": "tavern-keepers-trail",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "f5c0ff72-30ab-46c1-8646-2abaf23223ac",
+          "moderationState": "published",
+          "name": "Alicante / Alacant",
+          "status": 1,
+          "title": "Alicante / Alacant",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    },
+    {
+      "address": {
+        "addressCountry": "España",
+        "addressLocality": "",
+        "addressRegion": "Mutxamel",
+        "addressCounty": "",
+        "postOfficeBoxNumber": "",
+        "postalCode": "",
+        "streetAddress": ""
+      },
+      "eventType": [
+        {
+          "id": "83315910-48ad-4262-81b7-ce401db140e6",
+          "type": "taxonomy_term--event_type",
+          "text": "Gastronomy",
+          "icon": ""
+        }
+      ],
+      "location": {
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            38.415456,
+            -0.444935
+          ]
+        }
+      },
+      "startDate": "2026-11-20T12:00:00Z",
+      "endDate": "2026-11-29T21:00:00Z",
+      "seeAlsoRef": [],
+      "id": "Event:0fed9e9a_fff7_4a2a_a68f_b01439a8bdce",
+      "name": "Mutxamel Gastronomy Days",
+      "description": "<p><strong>Autumn tastes like Mutxamel!</strong></p>\n<p class=\"text-align-justify\">From 20 to 29 November, Mutxamel hosts its <strong>18th Gastronomy Days</strong>, a chance to discover and enjoy the town’s culinary heritage through dishes and menus offered by eleven local establishments.</p>\n<p class=\"text-align-justify\">Now an established event on the local food calendar, the festival is part of the <strong>“Mutxamel Gastronómico”</strong> project, which promotes local produce and flavours and showcases the town’s cuisine as a reason to visit.</p>\n<p class=\"text-align-justify\">Over ten days, including two weekends, local restaurants, bars and other venues will offer a variety of dishes and menus for anyone who wants to enjoy Mediterranean cuisine and discover Mutxamel’s dining scene.</p>\n<p> </p>\n",
+      "audience": [
+        {
+          "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+          "type": "taxonomy_term--audienceenum",
+          "text": "general",
+          "icon": ""
+        }
+      ],
+      "touristType": [
+        {
+          "id": "ffb1660f-1461-4678-b831-7c99735d5f9b",
+          "type": "taxonomy_term--producttype",
+          "text": "Gastronomy",
+          "icon": ""
+        }
+      ],
+      "category": [
+        {
+          "id": "cd9b298a-c52f-48e0-b378-2ecc57b1f599",
+          "type": "taxonomy_term--typology",
+          "text": "Catering",
+          "icon": ""
+        }
+      ],
+      "@type": "Event",
+      "headerMedia": [
+        {
+          "url": "https://cms.smartcostablanca.com/sites/default/files/2026-11/jornadas_gastronomicas_mutxamel.jpg",
+          "fid": "171d7b7b-97f7-4579-9273-4a3a43ccb31f",
+          "type": "image/jpeg",
+          "title": "jornadas_gastronomicas_mutxamel.jpg",
+          "link": {
+            "url": "https://cms.smartcostablanca.com/sites/default/files/2026-11/jornadas_gastronomicas_mutxamel.jpg",
+            "text": "jornadas_gastronomicas_mutxamel.jpg"
+          },
+          "thumbnail": "https://cms.smartcostablanca.com/sites/default/files/2026-11/jornadas_gastronomicas_mutxamel.jpg",
+          "altText": "jornadas gastronómicas_mutxamel",
+          "height": 2000,
+          "width": 1414
+        }
+      ],
+      "slug": "mutxamel-gastronomy-days",
+      "refDestination": [
+        {
+          "audience": [
+            {
+              "icon": "",
+              "id": "6b6f7532-8faa-44cf-baff-c8aa956aafe6",
+              "text": "general",
+              "type": "taxonomy_term--audienceenum"
+            }
+          ],
+          "category": [
+            {
+              "icon": "https://cms.smartcostablanca.com/sites/default/files/2024-04/la_ciudad.svg",
+              "id": "490bb261-2f1c-4a5f-8a6c-a36b1beaea22",
+              "text": "Tourist destination",
+              "type": "taxonomy_term--typology"
+            }
+          ],
+          "id": "ed937195-95db-41ad-a289-b2030632ab87",
+          "moderationState": "published",
+          "name": "Mutxamel",
+          "status": 1,
+          "title": "Mutxamel",
+          "touristType": [
+            {
+              "icon": "",
+              "id": "78587115-1c06-4c6b-8eb7-4299ad9c3df7",
+              "text": "Rural tourism",
+              "type": "taxonomy_term--touristtypeenum"
+            }
+          ],
+          "type": "TouristDestination"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "count": 57,
+    "limit": 15,
+    "offset": 0
+  }
+}

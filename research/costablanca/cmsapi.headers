@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Date: Sat, 28 Nov 2026 16:28:15 GMT
+Content-Type: application/json
+Content-Length: 55298
+Connection: keep-alive
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Methods: GET, PUT, POST, DELETE, PATCH, OPTIONS
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, locale
+Access-Control-Max-Age: 1728000
+Set-Cookie: BIGipServerRancher_80=554543296.20480.0000; path=/; Httponly; Secure
+

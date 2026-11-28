@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+PRODID:-//WordPress - MECv7.38.2//EN
+X-ORIGINAL-URL:https://alicanteturismo.com/
+X-WR-CALNAME:ALICANTE City &amp; Beach
+X-WR-CALDESC:Portal de Turismo de Alicante
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+X-LIC-LOCATION:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20260329T030000
+RRULE:FREQ=YEARLY;BYMONTH=03;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20261025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=4SU
+END:STANDARD
+END:VTIMEZONE
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+X-MS-OLK-FORCEINSPECTOROPEN:TRUE
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-a4e52aed3d75877b92a98448574fdfec@alicanteturismo.com
+DTSTART;TZID=Europe/Madrid:20260810T190000
+DTEND;TZID=Europe/Madrid:20260810T190000
+DTSTAMP:20260810T112323Z
+RRULE:FREQ=WEEKLY;BYDAY=SA
+CREATED:20260810
+LAST-MODIFIED:20260810
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+SUMMARY:Guided tour of the Sarrió Tower and Interpretation Centre
+DESCRIPTION:Discover the fascinating history of the defensive network that protected the Huerta de Alicante from pirate attacks during the 16th and 17th centuries.\nDesignated a Site of Cultural Interest, the Torre de Sarrió has reopened following its restoration and now houses the Huerta Towers Interpretation Centre. On this guided tour, you’ll discover how Alicante’s prosperous orchards and its prestigious wine were defended against legendary corsairs such as Barbarossa and Dragut through an ingenious system of interconnected towers.\nThe tour includes:\n\n\nA guided tour of the Interpretation Centre and access to the parts of the tower open to visitors.\n\n\nHistory of the Huerta de Alicante and the architecture of its defence towers.\n\n\nExplanation of the warning system used to detect pirate raids in the Mediterranean.\n\n\nAn unmissable experience to discover Alicante’s heritage, landscape and history from a different perspective.\nTIMETABLE AND PRICES\nSaturdays at 7.00 pm\nPrice: €4.95\nDuration: 60 minutes\nBook online at Torre Sarrió: https://guiasoficialescv.com/tours/tour/visita-a-la-torre-sarrio/\nFor further information:\n+34 693 771 105\nrefugios@guiasoficialescv.com\n
+URL:https://alicanteturismo.com/events/visita-guiada-a-la-torre-sarrio-y-centro-de-interpretacion/
+CATEGORIES:Cultura,Destacado,Visitas guiadas
+ATTACH;FMTTYPE=image/png:https://alicanteturismo.com/wp-content/uploads/2026/08/descargar-2.png
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,12 @@
+{
+    "intelephense.environment.phpVersion": "8.1.0",
+    "intelephense.environment.includePaths": [
+        "event-importer/vendor/php-stubs/wordpress-stubs",
+        "event-importer/vendor/woocommerce/action-scheduler"
+    ],
+    "intelephense.files.exclude": [
+        "**/.git/**",
+        "**/node_modules/**",
+        "**/research/**"
+    ]
+}

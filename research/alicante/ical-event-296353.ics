@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+PRODID:-//WordPress - MECv7.38.2//EN
+X-ORIGINAL-URL:https://alicanteturismo.com/
+X-WR-CALNAME:ALICANTE City &amp; Beach
+X-WR-CALDESC:Portal de Turismo de Alicante
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+X-LIC-LOCATION:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:20260329T030000
+RRULE:FREQ=YEARLY;BYMONTH=03;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:20261025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=4SU
+END:STANDARD
+END:VTIMEZONE
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+X-MS-OLK-FORCEINSPECTOROPEN:TRUE
+BEGIN:VEVENT
+CLASS:PUBLIC
+UID:MEC-860ec99d81d641c676450f04f83c387a@alicanteturismo.com
+DTSTART;TZID=Europe/Madrid:20261006T000000
+DTEND;TZID=Europe/Madrid:20261007T000000
+DTSTAMP:20250206T095028Z
+RRULE:FREQ=WEEKLY;BYDAY=TU,WE,TH,FR,SA,SU
+CREATED:20250206
+LAST-MODIFIED:20261109
+PRIORITY:5
+SEQUENCE:1
+TRANSP:OPAQUE
+SUMMARY:Visita guiada al yacimiento arqueológico Lucentum
+DESCRIPTION:El yacimiento arqueológico Lucentum está situado a 3 kilómetros del centro de la ciudad, en el área conocida como Tossal de Manises, donde se hallan estos restos arqueológicos de relevante importancia, como referencia del periodo íbero-romano y que perteneció a la ciudad romana de Lucentum, la antigua Alicante. Ocupa una extensión de 5 hectáreas, de las cuales 2,5 corresponden al núcleo de población antigua. Constituye así uno de los yacimientos arqueológicos más importantes de la Comunitat Valenciana y se encuentra muy cerca de la Playa de la Albufereta.\nHorario de atención telefónica para concertar visitas guiadas: de lunes a viernes de 09:00 h. a 15:00 h\nPara visitas concertadas de grupos escolares: tel 965 149 006 de 8:00 h a 15:00 h\n
+URL:https://alicanteturismo.com/events/visita-guiada-al-yacimiento-arqueologico-lucentum/
+ORGANIZER;CN=Museo Arqueológico de Alicante MARQ:MAILTO:info@marqalicante.com
+CATEGORIES:Ocio,Visitas,Visitas guiadas
+LOCATION:Calle Zeus, 03016 Alacant
+ATTACH;FMTTYPE=image/jpeg:https://alicanteturismo.com/wp-content/uploads/2025/02/Yacimiento-arqueologico-Lucentum.Lucentum-archaeological-remains-copia2.jpg
+END:VEVENT
+END:VCALENDAR

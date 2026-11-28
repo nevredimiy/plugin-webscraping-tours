@@ -1,0 +1,41 @@
+.eia-wrap .eia-run-now { display: inline-block; margin-left: 8px; vertical-align: top; margin-top: 9px; }
+.eia-wrap .eia-status { color: #50575e; }
+.eia-wrap .eia-tab { margin-top: 16px; }
+.eia-wrap .eia-placeholder { background: #fff; border: 1px solid #c3c4c7; padding: 8px 16px; max-width: 760px; }
+.eia-wrap .eia-filters { margin: 8px 0 12px; }
+.eia-wrap .eia-filters label { margin-right: 8px; }
+.eia-wrap table.eia-runs, .eia-wrap table.eia-log { margin-bottom: 16px; }
+.eia-wrap td.num, .eia-wrap th.num { text-align: right; }
+.eia-wrap tr.eia-active td { background: #f0f6fc; }
+.eia-wrap .eia-nowrap { white-space: nowrap; }
+.eia-wrap .eia-log pre { white-space: pre-wrap; word-break: break-word; max-height: 320px; overflow: auto; margin: 4px 0 0; font-size: 12px; }
+
+.eia-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; line-height: 18px; background: #dcdcde; color: #1d2327; }
+.eia-level-debug { background: #f0f0f1; color: #50575e; }
+.eia-level-info { background: #d8ecf9; color: #0a4b78; }
+.eia-level-warning { background: #fcf0c3; color: #614a00; }
+.eia-level-error, .eia-status-failed { background: #facfd2; color: #8a2424; }
+.eia-status-running, .eia-status-collected { background: #d8ecf9; color: #0a4b78; }
+.eia-status-done { background: #d1f0dd; color: #00450c; }
+.eia-wrap .eia-inline { display: inline; }
+.eia-wrap .eia-actions { white-space: nowrap; }
+.eia-wrap .eia-muted { color: #646970; }
+.eia-wrap .eia-url { font-size: 12px; word-break: break-all; }
+.eia-wrap .eia-add-source { margin-top: 24px; }
+.eia-wrap .eia-source-form textarea.code { font-size: 12px; }
+.eia-ev-ready, .eia-ev-published { background: #d1f0dd; color: #00450c; }
+.eia-ev-rejected, .eia-ev-duplicate { background: #f0f0f1; color: #50575e; }
+.eia-ev-error { background: #facfd2; color: #8a2424; }
+.eia-ev-review { background: #fcf0c3; color: #614a00; }
+.eia-wrap .eia-pair { background: #fff; border: 1px solid #c3c4c7; padding: 8px 12px 4px; margin: 0 0 16px; }
+.eia-wrap .eia-pair-head { margin: 4px 0 8px; }
+.eia-wrap .eia-pair table th.eia-pair-label { width: 110px; }
+.eia-wrap .eia-pair td { vertical-align: top; }
+.eia-wrap .eia-pair-actions { margin: 10px 0 6px; }
+.eia-wrap .eia-ai-result { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.eia-wrap .eia-ai-lang { background: #fff; border: 1px solid #c3c4c7; padding: 4px 14px; }
+.eia-wrap .eia-ai-lang h3 { margin: 10px 0 4px; color: #646970; font-size: 12px; }
+.eia-wrap .eia-warn { color: #8a2424; }
+.eia-wrap .eia-check { margin-right: 14px; white-space: nowrap; }
+.eia-wrap .eia-banner-preview { max-width: 100%; height: auto; border: 1px solid #c3c4c7; }
+.eia-wrap table.eia-catmap select { min-width: 220px; }

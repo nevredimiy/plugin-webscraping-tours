@@ -1,0 +1,9 @@
+HTTP/2 200 
+server: nginx
+date: Sat, 28 Nov 2026 16:24:45 GMT
+content-type: text/plain; charset=utf-8
+x-powered-by: PHP/8.3.37
+link: <https://alicanteturismo.com/wp-json/>; rel="https://api.w.org/"
+vary: Accept-Encoding
+x-powered-by: PleskLin
+
